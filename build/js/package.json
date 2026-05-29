@@ -1,0 +1,40 @@
+{
+  "author": "nusskuchen95@hotmail.de",
+  "dependencies": {
+    "@rebble/clay": "^1.0.10"
+  },
+  "keywords": [],
+  "name": "heartrate-proxy",
+  "pebble": {
+    "capabilities": [
+      "configurable",
+      "health"
+    ],
+    "displayName": "Heartrate Proxy",
+    "enableMultiJS": true,
+    "messageKeys": [
+      "HEARTRATE",
+      "TARGET_HOST",
+      "TargetHostSetting"
+    ],
+    "projectType": "native",
+    "resources": {
+      "media": []
+    },
+    "sdkVersion": "3",
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "gabbro",
+      "flint"
+    ],
+    "uuid": "727944c3-6d81-4989-80be-16636123690b",
+    "watchapp": {
+      "watchface": false
+    }
+  },
+  "version": "1.0.0"
+}

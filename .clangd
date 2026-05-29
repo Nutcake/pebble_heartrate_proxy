@@ -1,0 +1,4 @@
+CompileFlags: # Tweak the parse settings, example directory given to show format
+  Add:
+    - "-I/home/nutcake/.pebble-sdk/SDKs/4.9.169/sdk-core/pebble/emery/include"
+    - "-I/home/nutcake/Workspace/heartrate_proxy/build/include"
